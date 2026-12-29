@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "share"
+version = "0.1.0"
+description = "Compute Once, Update Many: Carrier-Receiver Computation Sharing for Efficient Video-LLM Understanding"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.5.0",
+    "triton>=3.0.0",
+    "transformers>=4.50.0",
+    "numpy>=1.24.0",
+    "pillow>=10.0.0",
+    "opencv-python>=4.8.0",
+    "accelerate>=0.30.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["share*", "calibration*", "eval*", "pruning*", "baselines*"]
